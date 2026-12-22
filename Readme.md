@@ -1,4 +1,4 @@
-#  WhatsApp & Telegram AI Bots
+#  WhatsApp & Telegram AI ChatBots
 
 This repository contains two powerful messaging bots built with Python:
 -  A WhatsApp GPT Chatbot using Flask, Twilio, and OpenAI
